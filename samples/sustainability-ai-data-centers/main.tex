@@ -1,0 +1,112 @@
+\documentclass[man,12pt]{apa7}
+\usepackage[american]{babel}
+\usepackage{csquotes}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{threeparttable}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage[style=apa,backend=biber]{biblatex}
+\addbibresource{references.bib}
+
+\title{Beyond the Credits: A Business Analytics Framework for Reconciling AI Data Center Energy Consumption and Authentic Green Marketing}
+\shorttitle{Beyond the Credits}
+\authorsnames{Author Name}
+\authorsaffiliations{Institution Name}
+
+\abstract{
+Organizations are racing to embed artificial intelligence (AI) into core workflows, but the sustainability narrative surrounding enterprise AI often obscures the physical energy and water demands of hyperscale data centers. This conceptual paper proposes the Location-Aware Green AI Analytics Framework (LAGAAF), a business analytics framework that connects physical infrastructure telemetry with authentic green marketing. The framework integrates location-based emissions, power usage effectiveness, water usage effectiveness, workload-level energy intensity, carbon-aware routing, and transparent marketing translation. Rather than relying on renewable energy certificates or power purchase agreements as substitutes for physical decarbonization, LAGAAF helps firms convert operational sustainability evidence into verifiable claims. The paper contributes to green marketing and sustainability management by extending prior work on consumer trust, brand quality, and resource efficiency to compute-intensive digital services. It also outlines a simulated evaluation plan for comparing location-based telemetry against market-based claims, assessing operational efficiency gains, and testing whether enterprise buyers respond more favorably to transparent sustainability evidence than to generic renewable-energy messaging.
+}
+
+\keywords{AI data centers, green marketing, business analytics, location-based emissions, power usage effectiveness, Scope 3 emissions}
+
+\begin{document}
+\maketitle
+
+\section{Introduction}
+
+Artificial intelligence has become a core infrastructure layer for contemporary business strategy. Firms deploy AI to automate knowledge work, support decision-making, personalize services, and extract value from large-scale data. Yet this managerial enthusiasm hides a material sustainability problem: the computational infrastructure required for model training and inference consumes large quantities of electricity and water. The environmental impact of AI is therefore not limited to abstract software use; it is rooted in the siting, cooling, energy sourcing, and utilization patterns of data centers.
+
+This paper addresses a disconnect between the marketing of sustainable enterprise AI and the physical energy consumption of hyperscale data center operations. Technology firms often communicate AI as a sustainability enabler, emphasizing optimization and digital efficiency. At the same time, many sustainability claims depend on market-based accounting mechanisms such as renewable energy certificates (RECs) and power purchase agreements (PPAs). These instruments may support renewable energy development, but they can also obscure the location-based emissions associated with actual electricity consumption at specific facilities.
+
+The research question guiding this paper is: \emph{How can business analytics reconcile the physical energy consumption of AI data centers with authentic, verifiable green marketing claims?} We answer by proposing the Location-Aware Green AI Analytics Framework (LAGAAF), which integrates physical infrastructure analytics, workload optimization, and transparent marketing translation.
+
+The paper makes two contributions. First, it extends green marketing research from tangible consumer products to compute-heavy digital services, where sustainability claims must account for infrastructure telemetry rather than packaging, distribution, or product attributes alone. Second, it introduces an analytics framework that enables firms to replace vague renewable-energy messaging with auditable claims based on location-based emissions, Power Usage Effectiveness (PUE), Water Usage Effectiveness (WUE), and workload-specific routing decisions.
+
+\section{Related Work}
+
+\subsection{Green Marketing and Brand Perception}
+
+Green marketing research has shown that environmental positioning can influence brand awareness, perceived quality, and consumer loyalty. Studies in traditional product contexts suggest that green products, green promotion, green pricing, and green distribution can improve loyalty and brand perceptions \parencite{mohammadi2023greenadvantage,nohekhan2024greenmarketing,ghobbe2023mental}. This literature is valuable because it establishes that environmental credibility can create commercial value. However, it is less developed for digital services, where the environmental footprint is hidden in remote infrastructure and mediated through data centers, APIs, and cloud procurement contracts.
+
+\subsection{Resource Efficiency and Organizational Capability}
+
+Resource efficiency research emphasizes the organizational capabilities required for sustainability implementation. For example, work on European SMEs links green jobs and environmental skills to resource-efficiency practices \parencite{bassi2021resource}. This perspective is relevant to AI infrastructure because authentic sustainability depends not only on marketing intent but also on technical and organizational capacity. Data center sustainability requires operations teams, data engineers, procurement specialists, and marketing leaders to share a common evidence base.
+
+\subsection{AI, Green Markets, and Financial Abstraction}
+
+Recent research has examined interactions among AI financial assets, clean-energy markets, and green bonds \parencite{shao2025dynamic}. Such studies reveal how investors perceive AI and green markets, but they remain financially abstract. The present paper shifts attention from financial spillovers to physical infrastructure metrics. A firm's green marketing claim should not be judged only by investment narratives or offset purchases; it should be evaluated against operational telemetry and location-specific grid realities.
+
+\section{The Location-Aware Green AI Analytics Framework}
+
+LAGAAF is designed to convert data center sustainability from a communications exercise into an analytics discipline. It contains three modules: Physical Infrastructure Analytics, Workload Optimization and Demand-Aware Scaling, and Transparent Marketing Translation.
+
+\subsection{Module 1: Physical Infrastructure Analytics}
+
+The first module captures granular telemetry from data center operations. Key variables include location-based emissions, local grid carbon intensity, PUE, WUE, server utilization, cooling load, workload type, and time of execution. The purpose is to create an auditable sustainability ledger that reflects physical operations rather than annualized market-based claims.
+
+\begin{table}[htbp]
+\centering
+\caption{Core Variables in the Physical Infrastructure Analytics Module}
+\begin{threeparttable}
+\begin{tabular}{lll}
+\toprule
+Metric & Unit & Strategic Use \\
+\midrule
+Location-based emissions & kg CO$_2$e & Measures physical grid impact \\
+PUE & Ratio & Tracks energy overhead beyond IT load \\
+WUE & L/kWh & Tracks water intensity of cooling \\
+Grid carbon intensity & g CO$_2$e/kWh & Enables carbon-aware workload routing \\
+Workload class & Category & Differentiates training, inference, and retrieval \\
+\bottomrule
+\end{tabular}
+\end{threeparttable}
+\end{table}
+
+\subsection{Module 2: Workload Optimization and Demand-Aware Scaling}
+
+The second module uses business analytics to route, defer, or right-size workloads. Incoming tasks are classified by computational intensity, urgency, latency tolerance, and model requirements. Non-urgent high-intensity workloads can be routed to lower-carbon regions or deferred until renewable energy availability improves. Latency-sensitive inference can be served by smaller localized models when accuracy requirements permit. This embeds sustainability into system design rather than treating it as a reporting afterthought.
+
+\subsection{Module 3: Transparent Marketing Translation}
+
+The third module converts operational evidence into green marketing claims. Instead of stating that a cloud service is ``100 percent renewable,'' firms can disclose specific, auditable improvements, such as reduced location-based Scope 3 emissions from carbon-aware routing or lower water intensity from improved cooling performance. This strengthens marketing authenticity because claims are traceable to operational data.
+
+\section{Evaluation Plan}
+
+Because hyperscaler telemetry is proprietary, the initial evaluation can use a simulated enterprise dataset. The simulation should include five geographic data center zones with different grid carbon intensities, cooling profiles, water constraints, latency distances, and renewable availability. Ten million AI API calls can be generated across workload categories such as retrieval, summarization, code generation, image generation, and complex reasoning.
+
+Three metrics are proposed. First, emissions accuracy can be measured using root mean square error between market-based reporting estimates and location-based physical emissions. Second, operational efficiency gains can be calculated in megawatt-hours saved through model right-sizing, workload deferral, and carbon-aware routing. Third, enterprise buyer trust can be tested through a survey comparing generic sustainability claims with LAGAAF-generated transparent claims.
+
+\section{Discussion}
+
+The framework has practical value for hyperscalers, enterprise AI buyers, and sustainability auditors. It allows technology vendors to demonstrate environmental progress with evidence and helps enterprise clients evaluate the Scope 3 implications of AI procurement. It also creates a strategic response to rising scrutiny of greenwashing.
+
+Several limitations must be addressed. Real-time grid carbon data may be unavailable or inconsistent in some regions. Carbon-aware routing may create latency overheads that are unacceptable for certain applications. Smaller firms may lack the telemetry infrastructure and environmental skills needed to implement the full framework, potentially widening capability gaps. The framework also carries ethical risks, including carbon colonialism if data centers are concentrated in renewable-rich but resource-vulnerable regions, and Jevons paradox if efficiency gains encourage unchecked AI consumption.
+
+\section{Conclusion}
+
+AI infrastructure creates a sustainability challenge that cannot be solved through marketing language alone. Authentic green marketing requires firms to connect claims to physical data center realities. LAGAAF provides a business analytics approach for doing so by linking location-based emissions, efficiency telemetry, workload routing, and transparent communication. The central argument is that sustainable enterprise AI must move beyond credits and toward verifiable operational accountability.
+
+\printbibliography
+
+\appendix
+\section{Reviewer-Risk Notes}
+
+\begin{itemize}
+  \item Add authoritative sources on data center electricity demand, Scope 2 accounting, RECs, PPAs, and grid carbon intensity before submission.
+  \item Clearly label simulated results as simulated until actual data are available.
+  \item Strengthen the theoretical bridge between green marketing authenticity and B2B enterprise procurement.
+  \item Consider adding hypotheses if submitting to an empirical management journal.
+\end{itemize}
+
+\end{document}

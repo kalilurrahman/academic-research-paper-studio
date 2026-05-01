@@ -18,20 +18,26 @@ import {
 } from "./lib/researchPaperBuilder";
 
 const defaultInput: ResearchPaperInput = {
-  topic: "AI adoption and managerial decision quality in emerging-market financial services",
+  topic:
+    "Beyond the Credits: A Business Analytics Framework for Reconciling AI Data Center Energy Consumption and Authentic Green Marketing",
   researchQuestion:
-    "How does generative AI adoption influence managerial decision quality, accountability, and strategic learning in financial services firms?",
-  field: "strategic management, information systems, organizational behavior",
-  method: "mixed-methods design with survey measures, archival performance indicators, and follow-up interviews",
-  theory: "dynamic capabilities, sociotechnical systems theory, and organizational learning",
-  dataContext: "Indian financial services firms, senior managers, AI-enabled analytics workflows, and decision review records",
-  targetJournal: "Academy of Management Journal, MIS Quarterly, Journal of Management Studies, or an aligned field journal",
+    "How can business analytics reconcile the physical energy consumption of AI data centers with authentic, verifiable green marketing claims?",
+  field: "business analytics, green marketing, information systems, sustainability management",
+  method:
+    "conceptual framework with a simulated enterprise AI workload evaluation across five geographic data center zones",
+  theory:
+    "green marketing authenticity, location-based emissions accounting, resource efficiency, and analytics-enabled operational transparency",
+  dataContext:
+    "hypothetical hyperscale AI infrastructure telemetry including PUE, WUE, local grid carbon intensity, workload classes, latency constraints, and Scope 3 reporting outputs",
+  targetJournal:
+    "Journal of Business Research, Business Strategy and the Environment, Information Systems Frontiers, or an aligned sustainability management journal",
   citationStyle: "apa7",
   paperLength: "journal",
   mode: "full-pipeline",
   contribution:
-    "Clarify when AI augmentation improves strategic decisions and when it weakens accountability or produces overreliance.",
-  constraints: "Keep the paper suitable for management and social science reviewers. Flag all unverified references.",
+    "Introduce the Location-Aware Green AI Analytics Framework (LAGAAF), linking real-time data center telemetry, carbon-aware workload routing, and transparent marketing translation.",
+  constraints:
+    "Use the supplied outline and references. Distinguish location-based emissions from market-based REC/PPA claims. Include risks such as greenwashing, carbon colonialism, latency trade-offs, and Jevons paradox.",
 };
 
 function triggerDownload(content: string, filename: string, type: string): void {
